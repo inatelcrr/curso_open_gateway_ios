@@ -1,0 +1,649 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		D31BA3002FE311E6009DEB63 /* AWSCognitoIdentityProvider in Frameworks */ = {isa = PBXBuildFile; productRef = D31BA2FF2FE311E6009DEB63 /* AWSCognitoIdentityProvider */; };
+		D31BA3042FE31F91009DEB63 /* JWTDecode in Frameworks */ = {isa = PBXBuildFile; productRef = D31BA3032FE31F91009DEB63 /* JWTDecode */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		D37F11B02FE1E8B800065420 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = D37F119A2FE1E8B400065420 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = D37F11A12FE1E8B400065420;
+			remoteInfo = OpenGatewayCursoiOS;
+		};
+		D37F11BA2FE1E8B800065420 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = D37F119A2FE1E8B400065420 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = D37F11A12FE1E8B400065420;
+			remoteInfo = OpenGatewayCursoiOS;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		D37F11A22FE1E8B400065420 /* OpenGatewayCursoiOS.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = OpenGatewayCursoiOS.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		D37F11AF2FE1E8B800065420 /* OpenGatewayCursoiOSTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = OpenGatewayCursoiOSTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		D37F11B92FE1E8B800065420 /* OpenGatewayCursoiOSUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = OpenGatewayCursoiOSUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		D37F11F92FE1EF8200065420 /* Exceptions for "OpenGatewayCursoiOS" folder in "OpenGatewayCursoiOS" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = D37F11A12FE1E8B400065420 /* OpenGatewayCursoiOS */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		D37F11A42FE1E8B400065420 /* OpenGatewayCursoiOS */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				D37F11F92FE1EF8200065420 /* Exceptions for "OpenGatewayCursoiOS" folder in "OpenGatewayCursoiOS" target */,
+			);
+			path = OpenGatewayCursoiOS;
+			sourceTree = "<group>";
+		};
+		D37F11B22FE1E8B800065420 /* OpenGatewayCursoiOSTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = OpenGatewayCursoiOSTests;
+			sourceTree = "<group>";
+		};
+		D37F11BC2FE1E8B800065420 /* OpenGatewayCursoiOSUITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = OpenGatewayCursoiOSUITests;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		D37F119F2FE1E8B400065420 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D31BA3042FE31F91009DEB63 /* JWTDecode in Frameworks */,
+				D31BA3002FE311E6009DEB63 /* AWSCognitoIdentityProvider in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D37F11AC2FE1E8B800065420 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D37F11B62FE1E8B800065420 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		D31BA3022FE31F91009DEB63 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		D37F11992FE1E8B400065420 = {
+			isa = PBXGroup;
+			children = (
+				D37F11A42FE1E8B400065420 /* OpenGatewayCursoiOS */,
+				D37F11B22FE1E8B800065420 /* OpenGatewayCursoiOSTests */,
+				D37F11BC2FE1E8B800065420 /* OpenGatewayCursoiOSUITests */,
+				D31BA3022FE31F91009DEB63 /* Frameworks */,
+				D37F11A32FE1E8B400065420 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		D37F11A32FE1E8B400065420 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				D37F11A22FE1E8B400065420 /* OpenGatewayCursoiOS.app */,
+				D37F11AF2FE1E8B800065420 /* OpenGatewayCursoiOSTests.xctest */,
+				D37F11B92FE1E8B800065420 /* OpenGatewayCursoiOSUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		D37F11A12FE1E8B400065420 /* OpenGatewayCursoiOS */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = D37F11C32FE1E8B800065420 /* Build configuration list for PBXNativeTarget "OpenGatewayCursoiOS" */;
+			buildPhases = (
+				D37F119E2FE1E8B400065420 /* Sources */,
+				D37F119F2FE1E8B400065420 /* Frameworks */,
+				D37F11A02FE1E8B400065420 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				D37F11A42FE1E8B400065420 /* OpenGatewayCursoiOS */,
+			);
+			name = OpenGatewayCursoiOS;
+			packageProductDependencies = (
+				D31BA2FF2FE311E6009DEB63 /* AWSCognitoIdentityProvider */,
+				D31BA3032FE31F91009DEB63 /* JWTDecode */,
+			);
+			productName = OpenGatewayCursoiOS;
+			productReference = D37F11A22FE1E8B400065420 /* OpenGatewayCursoiOS.app */;
+			productType = "com.apple.product-type.application";
+		};
+		D37F11AE2FE1E8B800065420 /* OpenGatewayCursoiOSTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = D37F11C62FE1E8B800065420 /* Build configuration list for PBXNativeTarget "OpenGatewayCursoiOSTests" */;
+			buildPhases = (
+				D37F11AB2FE1E8B800065420 /* Sources */,
+				D37F11AC2FE1E8B800065420 /* Frameworks */,
+				D37F11AD2FE1E8B800065420 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				D37F11B12FE1E8B800065420 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				D37F11B22FE1E8B800065420 /* OpenGatewayCursoiOSTests */,
+			);
+			name = OpenGatewayCursoiOSTests;
+			packageProductDependencies = (
+			);
+			productName = OpenGatewayCursoiOSTests;
+			productReference = D37F11AF2FE1E8B800065420 /* OpenGatewayCursoiOSTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		D37F11B82FE1E8B800065420 /* OpenGatewayCursoiOSUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = D37F11C92FE1E8B800065420 /* Build configuration list for PBXNativeTarget "OpenGatewayCursoiOSUITests" */;
+			buildPhases = (
+				D37F11B52FE1E8B800065420 /* Sources */,
+				D37F11B62FE1E8B800065420 /* Frameworks */,
+				D37F11B72FE1E8B800065420 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				D37F11BB2FE1E8B800065420 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				D37F11BC2FE1E8B800065420 /* OpenGatewayCursoiOSUITests */,
+			);
+			name = OpenGatewayCursoiOSUITests;
+			packageProductDependencies = (
+			);
+			productName = OpenGatewayCursoiOSUITests;
+			productReference = D37F11B92FE1E8B800065420 /* OpenGatewayCursoiOSUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		D37F119A2FE1E8B400065420 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2630;
+				LastUpgradeCheck = 2630;
+				TargetAttributes = {
+					D37F11A12FE1E8B400065420 = {
+						CreatedOnToolsVersion = 26.3;
+					};
+					D37F11AE2FE1E8B800065420 = {
+						CreatedOnToolsVersion = 26.3;
+						TestTargetID = D37F11A12FE1E8B400065420;
+					};
+					D37F11B82FE1E8B800065420 = {
+						CreatedOnToolsVersion = 26.3;
+						TestTargetID = D37F11A12FE1E8B400065420;
+					};
+				};
+			};
+			buildConfigurationList = D37F119D2FE1E8B400065420 /* Build configuration list for PBXProject "OpenGatewayCursoiOS" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = D37F11992FE1E8B400065420;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				D31BA2FE2FE311E6009DEB63 /* XCRemoteSwiftPackageReference "aws-sdk-swift" */,
+				D31BA3012FE31513009DEB63 /* XCRemoteSwiftPackageReference "JWTDecode" */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = D37F11A32FE1E8B400065420 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				D37F11A12FE1E8B400065420 /* OpenGatewayCursoiOS */,
+				D37F11AE2FE1E8B800065420 /* OpenGatewayCursoiOSTests */,
+				D37F11B82FE1E8B800065420 /* OpenGatewayCursoiOSUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		D37F11A02FE1E8B400065420 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D37F11AD2FE1E8B800065420 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D37F11B72FE1E8B800065420 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		D37F119E2FE1E8B400065420 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D37F11AB2FE1E8B800065420 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D37F11B52FE1E8B800065420 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		D37F11B12FE1E8B800065420 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = D37F11A12FE1E8B400065420 /* OpenGatewayCursoiOS */;
+			targetProxy = D37F11B02FE1E8B800065420 /* PBXContainerItemProxy */;
+		};
+		D37F11BB2FE1E8B800065420 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = D37F11A12FE1E8B400065420 /* OpenGatewayCursoiOS */;
+			targetProxy = D37F11BA2FE1E8B800065420 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		D37F11C12FE1E8B800065420 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = HR9NNBZRDK;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.2;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		D37F11C22FE1E8B800065420 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = HR9NNBZRDK;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.2;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		D37F11C42FE1E8B800065420 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = HR9NNBZRDK;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = br.inatel.OpenGatewayCursoiOS;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		D37F11C52FE1E8B800065420 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = HR9NNBZRDK;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = br.inatel.OpenGatewayCursoiOS;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		D37F11C72FE1E8B800065420 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = HR9NNBZRDK;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.2;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = br.inatel.OpenGatewayCursoiOSTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/OpenGatewayCursoiOS.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/OpenGatewayCursoiOS";
+			};
+			name = Debug;
+		};
+		D37F11C82FE1E8B800065420 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = HR9NNBZRDK;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.2;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = br.inatel.OpenGatewayCursoiOSTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/OpenGatewayCursoiOS.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/OpenGatewayCursoiOS";
+			};
+			name = Release;
+		};
+		D37F11CA2FE1E8B800065420 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = HR9NNBZRDK;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = br.inatel.OpenGatewayCursoiOSUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = OpenGatewayCursoiOS;
+			};
+			name = Debug;
+		};
+		D37F11CB2FE1E8B800065420 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = HR9NNBZRDK;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = br.inatel.OpenGatewayCursoiOSUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = OpenGatewayCursoiOS;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		D37F119D2FE1E8B400065420 /* Build configuration list for PBXProject "OpenGatewayCursoiOS" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D37F11C12FE1E8B800065420 /* Debug */,
+				D37F11C22FE1E8B800065420 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		D37F11C32FE1E8B800065420 /* Build configuration list for PBXNativeTarget "OpenGatewayCursoiOS" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D37F11C42FE1E8B800065420 /* Debug */,
+				D37F11C52FE1E8B800065420 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		D37F11C62FE1E8B800065420 /* Build configuration list for PBXNativeTarget "OpenGatewayCursoiOSTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D37F11C72FE1E8B800065420 /* Debug */,
+				D37F11C82FE1E8B800065420 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		D37F11C92FE1E8B800065420 /* Build configuration list for PBXNativeTarget "OpenGatewayCursoiOSUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D37F11CA2FE1E8B800065420 /* Debug */,
+				D37F11CB2FE1E8B800065420 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		D31BA2FE2FE311E6009DEB63 /* XCRemoteSwiftPackageReference "aws-sdk-swift" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/awslabs/aws-sdk-swift";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 1.7.21;
+			};
+		};
+		D31BA3012FE31513009DEB63 /* XCRemoteSwiftPackageReference "JWTDecode" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/auth0/JWTDecode.swift";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 4.0.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		D31BA2FF2FE311E6009DEB63 /* AWSCognitoIdentityProvider */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = D31BA2FE2FE311E6009DEB63 /* XCRemoteSwiftPackageReference "aws-sdk-swift" */;
+			productName = AWSCognitoIdentityProvider;
+		};
+		D31BA3032FE31F91009DEB63 /* JWTDecode */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = D31BA3012FE31513009DEB63 /* XCRemoteSwiftPackageReference "JWTDecode" */;
+			productName = JWTDecode;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = D37F119A2FE1E8B400065420 /* Project object */;
+}
