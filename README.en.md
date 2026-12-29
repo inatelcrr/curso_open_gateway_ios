@@ -1,6 +1,6 @@
 # Open Gateway Course iOS
 
-🇧🇷 [Leia em português](README.pt-BR.md)
+🇧🇷 [Leia em português](README.md)
 
 iOS demo app for the **Open Gateway** (CAMARA) network APIs. It signs users in by phone number through AWS Cognito, validates identity data with KYC Match, reads phone information and runs a simulated ride-sharing flow protected by Open Gateway APIs.
 
