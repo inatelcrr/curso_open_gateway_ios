@@ -1,10 +1,16 @@
-# Open Gateway Course iOS
+# Application for iOS, developed during the Open Gateway training course
 
 🇧🇷 [Leia em português](README.md)
 
 iOS demo app for the **Open Gateway** (CAMARA) network APIs. It signs users in by phone number through AWS Cognito, validates identity data with KYC Match, reads phone information and runs a simulated ride-sharing flow protected by Open Gateway APIs.
 
-Bundle ID: `br.inatel.OpenGatewayCursoiOS` · Swift · SwiftUI · AWS SDK for Swift (Cognito) · JWTDecode · Keychain.
+· Developed by xGMobile - EMBRAPII Inatel Competence Center in 5G and 6G Networks.
+
+📖 Do you want to know more about Open Gateway? Discover our **online training courses**:
+- [Training in Open Gateway - Android](https://online.inatel.br/curso/capacitacao-em-open-gateway-android/)
+- [Training in Open Gateway - iOS](https://online.inatel.br/curso/capacitacao-em-open-gateway-ios/)
+
+· Tags: Open Gateway, iOS, Swift, SwiftUI, Observable, SwiftData, Keychain, URLSession, AWS Cognito
 
 ## Requirements
 
