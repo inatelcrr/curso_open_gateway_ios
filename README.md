@@ -2,8 +2,6 @@
 
 🇺🇸 [Read in English](README.en.md)
 
-Para instruções de instalação, requisitos, estrutura do projeto e notas de segurança, consulte o README principal em inglês: [README.md](README.md).
-
 ---
 
 Aplicativo iOS de demonstração das APIs de rede do **Open Gateway** (CAMARA). Autentica o usuário pelo número de telefone com AWS Cognito, valida dados de identidade com KYC Match, consulta informações do telefone e executa um fluxo simulado de carona protegido por APIs do Open Gateway.
