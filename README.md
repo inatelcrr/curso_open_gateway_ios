@@ -1,6 +1,6 @@
 # Open Gateway Course iOS
 
-🇺🇸 [Read in English](README.md)
+🇺🇸 [Read in English](README.en.md)
 
 Para instruções de instalação, requisitos, estrutura do projeto e notas de segurança, consulte o README principal em inglês: [README.md](README.md).
 
