@@ -2,13 +2,16 @@
 
 🇧🇷 [Leia em português](README.md)
 
-iOS demo app for the **Open Gateway** (CAMARA) network APIs. It signs users in by phone number through AWS Cognito, validates identity data with KYC Match, reads phone information and runs a simulated ride-sharing flow protected by Open Gateway APIs.
+This project was created during the Open Gateway training course, which can be found in the following links. The project itself is an iOS application that uses the **Open Gateway** (CAMARA) APIs. It authenticates the user by phone number with AWS Cognito and the Open Gateway authorization code flow, validates identity data with KYC Match, and runs a simulated ride sharing flow. For it to work, you need the [backend](https://github.com/inatelcrr/curso_open_gateway_backend) project, which must be hosted on AWS.
 
 · Developed by xGMobile - EMBRAPII Inatel Competence Center in 5G and 6G Networks.
 
 📖 Do you want to know more about Open Gateway? Discover our **online training courses**:
 - [Training in Open Gateway - Android](https://online.inatel.br/curso/capacitacao-em-open-gateway-android/)
 - [Training in Open Gateway - iOS](https://online.inatel.br/curso/capacitacao-em-open-gateway-ios/)
+
+Also discover the project for Android, which can be found in the following repository:
+- [Android App](https://github.com/inatelcrr/curso_open_gateway_android)
 
 · Tags: Open Gateway, iOS, Swift, SwiftUI, Observable, SwiftData, Keychain, URLSession, AWS Cognito
 
